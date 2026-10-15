@@ -1,0 +1,12 @@
+{
+  "total_pairs": 22234,
+  "genuine_pairs": 8378,
+  "forged_pairs": 10856,
+  "negative_pairs": 3000,
+  "training_pairs": 15834,
+  "validation_pairs": 3162,
+  "test_pairs": 3238,
+  "leakage_detected": false,
+  "errors_count": 0,
+  "visualization_path": "D:\\Varun\\college work\\final year project\\project\\processed\\pairs_visualization.png"
+}

@@ -1,0 +1,21 @@
+{
+  "epochs": [
+    1
+  ],
+  "train_loss": [
+    0.0302
+  ],
+  "train_acc": [
+    0.9453
+  ],
+  "val_loss": [
+    0.0677
+  ],
+  "val_acc": [
+    0.7944
+  ],
+  "lr": [
+    0.001
+  ],
+  "total_training_time_seconds": 913.17
+}

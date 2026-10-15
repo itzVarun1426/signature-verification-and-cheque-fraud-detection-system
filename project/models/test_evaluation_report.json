@@ -1,0 +1,31 @@
+{
+  "test_csv": "processed/test_pairs.csv",
+  "total_test_pairs": 3238,
+  "optimal_threshold": 0.48,
+  "metrics": {
+    "accuracy": 0.887,
+    "precision": 0.808,
+    "recall": 0.8307,
+    "f1_score": 0.8192,
+    "confusion_matrix": {
+      "true_positives": 829,
+      "false_positives": 197,
+      "true_negatives": 2043,
+      "false_negatives": 169
+    }
+  },
+  "distance_stats": {
+    "genuine": {
+      "mean": 0.3342,
+      "std": 0.1777,
+      "min": 0.0,
+      "max": 0.9877
+    },
+    "forged": {
+      "mean": 1.1512,
+      "std": 0.5461,
+      "min": 0.1809,
+      "max": 2.9462
+    }
+  }
+}
