@@ -1,31 +1,31 @@
 {
   "test_csv": "processed/test_pairs.csv",
   "total_test_pairs": 3238,
-  "optimal_threshold": 0.48,
+  "optimal_threshold": 0.58,
   "metrics": {
-    "accuracy": 0.887,
-    "precision": 0.808,
-    "recall": 0.8307,
-    "f1_score": 0.8192,
+    "accuracy": 0.8968,
+    "precision": 0.7912,
+    "recall": 0.9038,
+    "f1_score": 0.8438,
     "confusion_matrix": {
-      "true_positives": 829,
-      "false_positives": 197,
-      "true_negatives": 2043,
-      "false_negatives": 169
+      "true_positives": 902,
+      "false_positives": 238,
+      "true_negatives": 2002,
+      "false_negatives": 96
     }
   },
   "distance_stats": {
     "genuine": {
-      "mean": 0.3342,
-      "std": 0.1777,
+      "mean": 0.3189,
+      "std": 0.1811,
       "min": 0.0,
-      "max": 0.9877
+      "max": 1.0672
     },
     "forged": {
-      "mean": 1.1512,
-      "std": 0.5461,
-      "min": 0.1809,
-      "max": 2.9462
+      "mean": 1.2952,
+      "std": 0.6018,
+      "min": 0.1039,
+      "max": 3.3413
     }
   }
 }
